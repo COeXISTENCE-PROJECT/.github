@@ -164,7 +164,7 @@ This project is developed within the [COeXISTENCE](https://www.rafalkucharskilab
     <img src="../static/contributors/cards/l2space.png" width="19%" alt="Kacper Drozd"/>
   </a>
   <a href="https://github.com/Ystne" title="Yann Dyinski">
-    <img src="../static/contributors/cards/Ystne.png" width="19%" alt="Yann Dyinski"/>
+    <img src="../static/contributors/cards/ystne.png" width="19%" alt="Yann Dyinski"/>
   </a>
 </p>
 

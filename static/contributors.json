@@ -28,13 +28,6 @@
       "group": "member"
     },
     {
-      "name": "Błażej Torbus",
-      "github": "Blato122",
-      "url": "https://github.com/Blato122",
-      "role": "Project member",
-      "group": "member"
-    },
-    {
       "name": "Kacper Drozd",
       "github": "L2Space",
       "url": "https://github.com/L2Space",
@@ -42,30 +35,9 @@
       "group": "member"
     },
     {
-      "name": "Mikołaj Rams",
-      "github": "mikolajRams",
-      "url": "https://github.com/mikolajRams",
-      "role": "Project member",
-      "group": "member"
-    },
-    {
-      "name": "Paweł Gora",
-      "github": "pgora",
-      "url": "https://github.com/pgora",
-      "role": "Project member",
-      "group": "member"
-    },
-    {
-      "name": "Michał Bujak",
-      "github": "michallbujak",
-      "url": "https://github.com/michallbujak",
-      "role": "Project member",
-      "group": "member"
-    },
-    {
-      "name": "Grzegorz Jamróz",
-      "github": "GrzegorzJamroz",
-      "url": "https://github.com/GrzegorzJamroz",
+      "name": "Yann Dyinski",
+      "github": "Ystne",
+      "url": "https://github.com/Ystne",
       "role": "Project member",
       "group": "member"
     },
@@ -77,18 +49,39 @@
       "group": "member"
     },
     {
-      "name": "Dominik Gaweł",
-      "github": "dg7s",
-      "url": "https://github.com/dg7s",
-      "role": "Affiliated contributor",
-      "group": "external"
+      "name": "Błażej Torbus",
+      "github": "Blato122",
+      "url": "https://github.com/Blato122",
+      "role": "Former member",
+      "group": "former"
     },
     {
-      "name": "Małgorzata Sudoł",
-      "github": "msudolm",
-      "url": "https://github.com/msudolm",
-      "role": "Affiliated contributor",
-      "group": "external"
+      "name": "Mikołaj Rams",
+      "github": "mikolajRams",
+      "url": "https://github.com/mikolajRams",
+      "role": "Former member",
+      "group": "former"
+    },
+    {
+      "name": "Paweł Gora",
+      "github": "pgora",
+      "url": "https://github.com/pgora",
+      "role": "Former member",
+      "group": "former"
+    },
+    {
+      "name": "Michał Bujak",
+      "github": "michallbujak",
+      "url": "https://github.com/michallbujak",
+      "role": "Former member",
+      "group": "former"
+    },
+    {
+      "name": "Grzegorz Jamróz",
+      "github": "GrzegorzJamroz",
+      "url": "https://github.com/GrzegorzJamroz",
+      "role": "Former member",
+      "group": "former"
     },
     {
       "name": "Michał Hoffmann",
@@ -110,6 +103,20 @@
       "url": "https://github.com/natdesc",
       "role": "Former member",
       "group": "former"
+    },
+    {
+      "name": "Dominik Gaweł",
+      "github": "dg7s",
+      "url": "https://github.com/dg7s",
+      "role": "Affiliated contributor",
+      "group": "external"
+    },
+    {
+      "name": "Małgorzata Sudoł",
+      "github": "msudolm",
+      "url": "https://github.com/msudolm",
+      "role": "Affiliated contributor",
+      "group": "external"
     }
   ]
 }

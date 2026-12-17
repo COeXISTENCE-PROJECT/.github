@@ -160,27 +160,15 @@ This project is developed within the [COeXISTENCE](https://www.rafalkucharskilab
   <a href="https://github.com/Limexcyan" title="Łukasz Gorczyca">
     <img src="../static/contributors/cards/limexcyan.png" width="19%" alt="Łukasz Gorczyca"/>
   </a>
-  <a href="https://github.com/Blato122" title="Błażej Torbus">
-    <img src="../static/contributors/cards/blato122.png" width="19%" alt="Błażej Torbus"/>
-  </a>
   <a href="https://github.com/L2Space" title="Kacper Drozd">
     <img src="../static/contributors/cards/l2space.png" width="19%" alt="Kacper Drozd"/>
+  </a>
+  <a href="https://github.com/Ystne" title="Yann Dyinski">
+    <img src="../static/contributors/cards/Ystne.png" width="19%" alt="Yann Dyinski"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mikolajRams" title="Mikołaj Rams">
-    <img src="../static/contributors/cards/mikolajrams.png" width="19%" alt="Mikołaj Rams"/>
-  </a>
-  <a href="https://github.com/pgora" title="Paweł Gora">
-    <img src="../static/contributors/cards/pgora.png" width="19%" alt="Paweł Gora"/>
-  </a>
-  <a href="https://github.com/michallbujak" title="Michał Bujak">
-    <img src="../static/contributors/cards/michallbujak.png" width="19%" alt="Michał Bujak"/>
-  </a>
-  <a href="https://github.com/GrzegorzJamroz" title="Grzegorz Jamróz">
-    <img src="../static/contributors/cards/grzegorzjamroz.png" width="19%" alt="Grzegorz Jamróz"/>
-  </a>
   <a href="https://github.com/RafalKucharskiPK" title="Rafał Kucharski">
     <img src="../static/contributors/cards/rafalkucharskipk.png" width="19%" alt="Rafał Kucharski"/>
   </a>
@@ -205,7 +193,23 @@ This project is developed within the [COeXISTENCE](https://www.rafalkucharskilab
     <img src="../static/contributors/cards/natdesc.png" width="19%" alt="Natello Descormier"/>
   </a>
 </p>
-
+<p align="center">
+  <a href="https://github.com/Blato122" title="Błażej Torbus">
+    <img src="../static/contributors/cards/blato122.png" width="19%" alt="Błażej Torbus"/>
+  </a>
+  <a href="https://github.com/mikolajRams" title="Mikołaj Rams">
+    <img src="../static/contributors/cards/mikolajrams.png" width="19%" alt="Mikołaj Rams"/>
+  </a>
+  <a href="https://github.com/pgora" title="Paweł Gora">
+    <img src="../static/contributors/cards/pgora.png" width="19%" alt="Paweł Gora"/>
+  </a>
+  <a href="https://github.com/michallbujak" title="Michał Bujak">
+    <img src="../static/contributors/cards/michallbujak.png" width="19%" alt="Michał Bujak"/>
+  </a>
+  <a href="https://github.com/GrzegorzJamroz" title="Grzegorz Jamróz">
+    <img src="../static/contributors/cards/grzegorzjamroz.png" width="19%" alt="Grzegorz Jamróz"/>
+  </a>
+</p>
 
 
 ### 🔎 Pipeline at glance (from [here](https://www.nature.com/articles/s41598-025-90783-w))
